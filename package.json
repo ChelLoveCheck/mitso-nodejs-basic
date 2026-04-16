@@ -1,8 +1,5 @@
 {
-  "name": "file-manager",
+  "name": "lab3-cli",
   "version": "1.0.0",
-  "type": "module",
-  "scripts": {
-    "start": "node src/index.js"
-  }
+  "type": "module"
 }
